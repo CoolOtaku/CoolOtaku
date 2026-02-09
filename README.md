@@ -1,9 +1,9 @@
 # Hi there! 👋
 
-<a href="https://drive.google.com/file/d/1S_RItUz5JoIKj9hsiu7o0JPZ_jOPxf6w/view?usp=sharing" target="_blank">
+<a href="https://drive.google.com/file/d/11WHdcFBYj0HzrkpjqYjuPHm1fHvmsT68/view?usp=sharing" target="_blank">
 <img src="https://img.shields.io/badge/Resume  EN-%230075a8?style=for-the-badge&logo=codeigniter&logoColor=white">
 </a>
-<a href="https://drive.google.com/file/d/1IVpZdRzbnLhTlPVX_0ABt2wm7CDa9asz/view?usp=sharing" target="_blank">
+<a href="https://drive.google.com/file/d/1Mey8P6PXnGc_2lzFuxwRTx3OIGYY1e3V/view?usp=sharing" target="_blank">
 <img src="https://img.shields.io/badge/Resume  UA-ff69b4.svg?style=for-the-badge&logo=codeigniter&logoColor=white">
 </a>
 
