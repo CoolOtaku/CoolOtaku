@@ -49,7 +49,7 @@
 - <a href="#arcade_games">**🎮 Arcade Games 🎮**</a>
 - <a href="#casino_games">**♧ Casino Games ♧**</a>
 - <a href="#web_sites">**🌐 Web Sites 🌐**</a>
-- <a href="#desktop_application">**🖥 Desktop Application 🖥**</a>
+- <a href="#desktop_application">**🖥️ Desktop Application 🖥️**</a>
 
 <h2 id="android_applications" align="center">📱 Android Applications 📱</h2>
 
@@ -249,7 +249,7 @@
 <a href="https://github.com/CoolOtaku/online-victorine.com"><img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=CoolOtaku&repo=online-victorine.com&theme=dark&title_color=0075a8&icon_color=0075a8&text_color=ffffff&hide_border=true"/></a>
 </p>
 
-<h2 id="desktop_application" align="center">🖥 Desktop Application 🖥</h2>
+<h2 id="desktop_application" align="center">🖥️ Desktop Application 🖥️</h2>
 
 <p align="center"><img height="128" src="https://github.com/CoolOtaku/testTkinter/blob/f6ce5d5c938263a6a78da7bd43280f5b7fd0d560/src/bg.jpg"/></p>
 <h3 align="center">Інтерактивний інструмент для аналізу математичних функцій</h3>
